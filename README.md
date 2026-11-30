@@ -2,7 +2,9 @@
 
 A 3D-printed robot that turns a physical 3×3 cube one face at a time. Enter the sticker colors in the desktop app, generate a solution, and press **GO** to send the turns to an Arduino. Six stepper motors surround the cube, each aligned to turn one face.
 
-![Assembled robot holding a cube between the motor couplers](media/assembled-robot.jpg)
+![Robot turning the faces of a physical cube](media/robot-demo.gif)
+
+[Watch the short hardware demo (MP4)](media/robot-demo.mp4)
 
 ## From stickers to motor steps
 
@@ -21,6 +23,8 @@ The frame holds six motors around the cube and positions their couplers against 
 | ![CAD render showing the frame and motor layout](media/cad-assembly.jpg) | ![Printed frame and installed stepper motors](media/motor-mounts.jpg) |
 
 ![Controller and stepper drivers on the prototype bench](media/controller-and-drivers.jpg)
+
+![Assembled robot holding a cube between the motor couplers](media/assembled-robot.jpg)
 
 ## Source and setup
 

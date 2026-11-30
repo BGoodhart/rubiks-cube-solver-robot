@@ -26,16 +26,7 @@ The frame holds six motors around the cube and positions their couplers against 
 
 ![Assembled robot holding a cube between the motor couplers](media/assembled-robot.jpg)
 
-## Source and setup
+## Source code
 
 - [Cubesolver.py](Cubesolver.py) contains the Tkinter interface, cube model, solution queue, and serial communication.
 - [CubeRobotFull.ino](firmware/CubeRobotFull/CubeRobotFull.ino) contains the Arduino firmware and the step and direction pin assignments.
-
-Install the Python dependencies in an environment with Tkinter, then start the desktop app.
-
-```sh
-python -m pip install -r requirements.txt
-python Cubesolver.py
-```
-
-To use the physical robot, upload the sketch to the matching Arduino board and set `COM_PORT` near the top of `Cubesolver.py` to your board's serial port. The included pin assignments, turn directions, and step counts reflect this prototype. Check each face's travel and direction on your hardware before running a full move sequence.
